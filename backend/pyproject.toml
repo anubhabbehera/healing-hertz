@@ -9,9 +9,9 @@ authors = [{ name = "Anubhab Behera" }]
 # can't change behavior; uv.lock holds the exact resolved versions and is what
 # CI and the Docker build install from (`uv sync --frozen`).
 dependencies = [
-    "fastapi>=0.141.1,<0.166",
+    "fastapi>=0.141.1,<0.169",
     "uvicorn[standard]>=0.52.1,<0.55",
-    "httpx>=0.28.1,<0.29",
+    "httpx>=0.28.1,<0.30",
     "sqlalchemy[asyncio]>=2.0.52,<2.2",
     "aiosqlite>=0.22.1,<0.23",
     "pydantic>=2.13.4,<3",
