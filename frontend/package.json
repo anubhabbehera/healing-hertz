@@ -11,18 +11,18 @@
   },
   "dependencies": {
     "@fontsource-variable/outfit": "^5.3.1",
-    "@tanstack/react-query": "^5.108.6",
+    "@tanstack/react-query": "^5.108.9",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.7",
+    "react-router-dom": "^7.18.8",
     "recharts": "^3.11.3"
   },
   "devDependencies": {
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
-    "oxlint": "^1.97.0",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.1"
+    "oxlint": "^1.98.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
   }
 }
