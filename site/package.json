@@ -14,7 +14,7 @@
     "check": "astro check"
   },
   "dependencies": {
-    "@fontsource-variable/outfit": "^5.3.1",
+    "@fontsource-variable/outfit": "^6.0.0",
     "astro": "^7.5.3"
   },
   "overrides": {
